@@ -45,7 +45,7 @@ ISBN 978-7-302-69359-8
 
 ## 课程大纲
 
-2025–2026 年新课程，七大版块，从头录制，目录已列 146 节，永久更新。
+2025–2026 年新课程，七大版块，从头录制，目录已列 172 节，永久更新。
 
 ### 一版块：现代 C++ 从零到浏览器开发
 
@@ -405,9 +405,72 @@ WebKit 内核小巧精致，可以自由定制、拓展海量功能：各类指�
 
 ### 七版块：安卓端指纹浏览器 APK 开发
 
-从零开始，使用 AI 编译和定制移动端的指纹浏览器 APK，过 FingerprintJS 检测。
+从零开始，使用 AI 编译和定制移动端的指纹浏览器 APK，过 FingerprintJS 检测。基于安卓版 Firefox（GeckoView）。
 
 **新教程，正在更新。**
+
+<details>
+<summary><b>展开课表</b>（计划 26 节）</summary>
+<br>
+<table>
+<tr>
+<td><b>AI 拉取源码</b></td>
+<td>
+<code>01</code> 编译环境和 AI 编程工具准备<br>
+<code>02</code> 用 AI 拉取 Firefox 源码<br>
+<code>03</code> 用 AI 安装安卓 SDK、NDK 和 JDK
+</td>
+</tr>
+<tr>
+<td><b>AI 编译 APK</b></td>
+<td>
+<code>04</code> mozconfig 配置讲解：arm64 真机和 x86_64 模拟器<br>
+<code>05</code> 用 AI 编译出第一个 APK<br>
+<code>06</code> 编译报错交给 AI 排查<br>
+<code>07</code> APK 安装到真机和模拟器
+</td>
+</tr>
+<tr>
+<td><b>AI 分析源码</b></td>
+<td>
+<code>08</code> 安卓版 Firefox 的结构：Fenix、GeckoView 和 Gecko<br>
+<code>09</code> 安卓多进程架构：主进程和内容进程<br>
+<code>10</code> logcat 日志和断点调试<br>
+<code>11</code> 用 AI 分析 FingerprintJS 采集了哪些指纹<br>
+<code>12</code> 用 AI 定位每项指纹对应的源码位置
+</td>
+</tr>
+<tr>
+<td><b>指纹传递</b></td>
+<td>
+<code>13</code> 用 geckoview-config.yaml 传递参数和 pref<br>
+<code>14</code> APK 启动时读取本地指纹配置文件<br>
+<code>15</code> 把指纹配置传给内容进程
+</td>
+</tr>
+<tr>
+<td><b>AI 修改指纹</b></td>
+<td>
+<code>16</code> UA 指纹：Android 版本号和 Mobile 标识<br>
+<code>17</code> platform、oscpu 和 CPU 核心数<br>
+<code>18</code> 屏幕分辨率、像素比和触摸点数<br>
+<code>19</code> 语言和时区指纹<br>
+<code>20</code> 字体指纹<br>
+<code>21</code> canvas 指纹<br>
+<code>22</code> WebGL 指纹：GPU 厂商和型号<br>
+<code>23</code> 音频指纹和 baseLatency
+</td>
+</tr>
+<tr>
+<td><b>检测与发布</b></td>
+<td>
+<code>24</code> 过 FingerprintJS 检测：逐项核对和补漏<br>
+<code>25</code> 修改包名、应用名和图标<br>
+<code>26</code> 编译签名好的 release 版 APK 给别人用
+</td>
+</tr>
+</table>
+</details>
 
 ## 往期课程与资料
 
