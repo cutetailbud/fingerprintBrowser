@@ -32,6 +32,13 @@ ISBN 978-7-302-69359-8
 直到自己做出浏览器内核相关项目。
 </p>
 
+<p align="center"><sub>赞助商</sub></p>
+
+<p align="center">
+<a href="https://www.fastaitoken.com"><img src="assets/sponsor-fastaitoken.png" width="300" alt="FastAIToken"></a><br>
+<sub>一站式大模型 API 聚合平台</sub>
+</p>
+
 <p align="center">
 <a href="#课程大纲"><b>课程大纲</b></a>&nbsp; · &nbsp;<a href="#往期课程与资料"><b>往期课程</b></a>&nbsp; · &nbsp;<a href="#价格"><b>价格</b></a>&nbsp; · &nbsp;<a href="#加我微信"><b>加我微信</b></a>
 </p>
